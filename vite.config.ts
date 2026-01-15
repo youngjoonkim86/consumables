@@ -7,8 +7,9 @@ export default defineConfig({
   server: {
     port: 5173,
     strictPort: true,
+    host: true, // 외부 터널 서비스(cloudflared)가 접근할 수 있도록 허용
   },
   define: {
-    'process.env': process.env
+    'process.env.API_KEY': JSON.stringify(process.env.API_KEY)
   }
 });
