@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Smart Parts Ordering System",
+  "description": "A comprehensive digitalized system for managing parts orders, featuring real-time tracking, administrative oversight, and AI-powered part analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
